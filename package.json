@@ -1,0 +1,13 @@
+{
+  "name": "qa-llm-bpjs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "eval": "promptfoo eval --no-cache --repeat 5 -j 2 -o hasil/hasil.json",
+    "view": "promptfoo view"
+  },
+  "devDependencies": {
+    "promptfoo": "0.126.0"
+  }
+}
